@@ -55,7 +55,7 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 - **Same core loop with tweaks is fine. Reskins are not.** The user is happy to reuse proven loops (that's why they're proven), but never as another "Throw a / Grow a / Steal a ___" with a new theme.
 - **Feel like the proven hits.** The user likes the *style* of Steal An Egg / Grow a Garden / Steal a Brainrot: collect → earn → upgrade, rare spawns, social tension. New ideas should have that proven feel with a **new core verb**. "Not like the other games" (odd formats with no proven precedent) is a minus.
 - **Pets/creatures are good when there's variety** (lots of different creatures and rarities). **Avoid games built around a single animal** (e.g. "you're a puppy").
-- **Liked:** Roll It Home ("good, simple loop like Steal An Egg") · harsh strategy (wanted Doomsday Nations harsh, not softened).
+- **Liked:** Roll It Home ("good, simple loop like Steal An Egg") · Raid Their Base ("getting better": exciting activity, proven loop + async-raid/revenge twist, short title and pitch) · harsh strategy (wanted Doomsday Nations harsh, not softened).
 - **Rejected, with reasons (don't repeat these mistakes):**
   - Paper Rush: ditched
   - Drill & Defend: two genres glued together; no reason to defend when you can stay underground
