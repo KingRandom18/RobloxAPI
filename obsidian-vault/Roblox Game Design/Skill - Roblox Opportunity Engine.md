@@ -51,7 +51,7 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 | 5 | **Easy to pick up, appeals to ALL ages** | Anyone, from a young kid to a teen or adult, understands it within seconds of playing, with no reading. No supply chains, ordering computers, crafting trees or confusing currencies. (The user's own supply-ordering game lost most players exactly at that step.) **But the theme and fun must appeal to everyone, not just little kids**: nothing babyish, and real choices and mastery. |
 | 6 | **Fair monetisation** | "If I were a player, what would I *want* to buy to go faster / get something rare / look cool?" No pay-to-win, no frustration-by-design. Paid random items must show odds and respect PolicyService restrictions (under-18 blocks in some regions). |
 | 7 | **Solo-dev feasible** | A playable prototype in ≤2 weeks. |
-| 8 | **Title under 5 words that explains the loop** | At a glance, the name tells you what you *do*. Use the **verb + thing** shape: "Run a Hot Chocolate Stand", "Grow a Garden", "Steal an Egg". **Test:** could someone who has never seen the game guess the core action from the title alone? Long or abstract names ("Puppy Stampede and Roundup", "Balloon Bandits") fail: they're complicated or don't say what you do. The verb must be the game's real core action. Don't borrow a saturated verb (Steal/Grow/Throw) unless that *is* the action. |
+| 8 | **Title of 5 words max that explains the loop** | At a glance, the name tells you what you *do*. Use the **verb + thing** shape: "Run a Hot Chocolate Stand", "Grow a Garden", "Steal an Egg". **Test:** could someone who has never seen the game guess the core action from the title alone? Long or abstract names ("Puppy Stampede and Roundup", "Balloon Bandits") fail: they're complicated or don't say what you do. The verb must be the game's real core action. Don't borrow a saturated verb (Steal/Grow/Throw) unless that *is* the action. |
 
 ## The user's taste (learned from their feedback, apply every run)
 - **Same core loop with tweaks is fine. Reskins are not.** The user is happy to reuse proven loops (that's why they're proven), but never as another "Throw a / Grow a / Steal a ___" with a new theme.
@@ -128,7 +128,7 @@ an unmitigated failure pattern from the Step 4b audit.
 - Like-ratio warning: harsh/rage designs land around 66–74% (ARMAGEDDON, Tower of Hell). Fine for a skill niche, so size the market down.
 
 ### Step 6 — Develop the top 5
-For each: identity (name: **under 5 words, verb + thing, passes design rule 8**; give 2–3 options, genre, 1-line pitch, audience, USP) · core loop · first 10s/30s/60s/5min ·
+For each: identity (name: **5 words max, verb + thing, passes design rule 8**; give 2–3 options, genre, 1-line pitch, audience, USP) · core loop · first 10s/30s/60s/5min ·
 movement & interaction · progression · secondary mechanics · random events · return-tomorrow test
 (5 min / 30 min / tomorrow / next week / month) · competitors (strengths/weaknesses/gap) ·
 monetisation (each item: who buys, why, does free still feel fun?) · dev difficulty (Easy/Moderate/Difficult/Very difficult),
