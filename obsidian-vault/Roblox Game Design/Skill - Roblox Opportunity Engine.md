@@ -33,9 +33,9 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 9. Challenge your own top pick: always write "why it could fail".
 10. **References are for learning, never for copying.** Every game in `references/` (and any competitor you research) is there only to learn what went well and what went wrong. **Never copy a game 1:1, and never reskin one**: no cloning its loop, map, characters, art, UI, name or monetisation setup with a new theme. Take *lessons* ("theft needs counterplay", "protect the economy"), not *games*.
     **Originality test (every idea must pass all four):**
-    1. **New core verb:** the main thing the player physically does is not the same as the reference's (stealing on foot ≠ popping balloons mid-air).
-    2. **Different loop:** if you swapped the theme back to the reference's, would it be the same game? If yes → reskin → drop it.
-    3. **Not a self-reskin:** it doesn't share the whole loop of one of our own earlier ideas.
+    1. **Proven loops are encouraged.** Reusing a loop shape that's proven to work (get → carry → hatch → earn → upgrade; plant → grow → sell; cast → reel → sell) is good, **but at least one step needs a real mechanical twist that changes what the player does or decides**, not just what it looks like.
+    2. **Banned: saturated title formulas.** No "Throw a ___", "Grow a ___", "Steal a ___" (or "+1 ___ every second", "Be a ___") with a new noun. There are thousands of them. **Swap test:** if the only change from a reference is the theme/noun/title, it's a reskin → reject.
+    3. **Not a self-reskin:** it doesn't share the whole loop *and* twist of one of our own earlier ideas.
     4. **Own identity:** original name, characters, art direction and world (no borrowed IP, no look-alike branding).
     When describing an idea, say which **lesson** you took from each reference, never "like X but with Y"
 11. **Check whether competitors spiked and died.** Pull live stats (`games.roblox.com/v1/games?universeIds=`) and compare visits/favourites against playing-now. Many mechanic games get millions of visits and 85–95% likes, then fall to near zero (30 Nov 2026: Catch A Zoo 9.3M visits → 0 playing; Robong Survivors 7M → 4; roll the world 9.9M → 362). If so, demand is proven and the gap is **retention**, so design the return-tomorrow layer first.
@@ -53,6 +53,7 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 | 7 | **Solo-dev feasible** | A playable prototype in ≤2 weeks. |
 
 ## The user's taste (learned from their feedback, apply every run)
+- **Same core loop with tweaks is fine. Reskins are not.** The user is happy to reuse proven loops (that's why they're proven), but never as another "Throw a / Grow a / Steal a ___" with a new theme.
 - **Feel like the proven hits.** The user likes the *style* of Steal An Egg / Grow a Garden / Steal a Brainrot: collect → earn → upgrade, rare spawns, social tension. New ideas should have that proven feel with a **new core verb**. "Not like the other games" (odd formats with no proven precedent) is a minus.
 - **Pets/creatures are good when there's variety** (lots of different creatures and rarities). **Avoid games built around a single animal** (e.g. "you're a puppy").
 - **Liked:** Roll It Home ("good, simple loop like Steal An Egg") · harsh strategy (wanted Doomsday Nations harsh, not softened).
@@ -62,6 +63,7 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
   - Stampede Pups (herding): **repetitive, no appeal, babyish, single animal, nothing like the proven hits**
   - Soft Tiny Nations: the user wanted it harsh
   - UFO abduction: a reskin of the ball idea
+- **Checked and already taken by live games (30 Nov 2026):** creature fusion/discovery (Impossible Animals), ride-to-tame (Catch A Pet And Ride it!, Catch And Tame!), trap-and-bait (dead, never took off). The creature-collecting space is very crowded, so a creature idea needs a twist none of these have.
 - Before pitching, ask: *would a teenager play this? Would it sit next to Steal An Egg on the charts? Is it still fun on the 20th round?*
 
 ## Workflow

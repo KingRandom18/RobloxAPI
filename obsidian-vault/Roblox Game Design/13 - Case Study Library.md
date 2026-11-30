@@ -199,6 +199,15 @@ Labels: **[E]** evidence (sourced) · **[C]** community/commentary (Reddit, DevF
 | Trap it 🧀🐀💰 | 407K | 1.4K | 78% | 0 |
 **Lesson:** the trap-and-wait verb has been tried twice and **never spiked**. That's low demand, not a retention gap (compare section C).
 
+## I. Creature fusion & taming (crowded, 30 Nov 2026) [E]
+| Game | Created | Visits | Fav | Like | Playing |
+|---|---|---|---|---|---|
+| Catch And Tame! (Manta Games) | Nov 2025 | **471M** | 1.29M | 98% | 524 |
+| Impossible Animals (fuse into hybrids) | Sep 2026 | 20.3M | 144K | **98.6%** | 1,286 (rising) |
+| Catch A Pet And Ride it! | Oct 2026 | 4.3M | 24K | 97% | **4,692 (rising)** |
+| Creatures Tycoon (fuse, 500+ creatures) | 2018 | 34M | 150K | 77% | 0 |
+**Lessons:** creature collecting with a taming/fusion twist has huge demand (471M visits in a year) and *very* high like ratios, but it's packed with new, live competitors. Catch And Tame! shows the spike-and-fade again (471M visits → 524 playing). A new creature game needs a twist none of these have, and a retention layer.
+
 ## G. DevForum lessons (developers diagnosing their own games) [C]
 - Mining sim dev: **D1 ~5%**. Funnel showed **almost half of players never looked at the game**, partly due to a long fake loading screen.
 - Another dev: **lost 30% of players in the first minute**. Cause was UI clutter and onboarding.

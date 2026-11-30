@@ -44,8 +44,8 @@ It should be good, but the game has to be fun enough that it doesn't look like a
 ## 7. Feasible solo
 Build a playable prototype in ≤2 weeks and test the core mechanic before building a big game.
 
-## 8. No copies, no reskins
-Reference games are only there to learn what went well and what went wrong. **Never copy a game 1:1 or reskin it** (same loop, new theme). Take the lesson, not the game. Every idea must have its own core action, its own loop and its own identity. See the originality test in [[Skill - Roblox Opportunity Engine]].
+## 8. Proven loops yes, reskins no
+Using a proven core loop with **real tweaks** is fine, because the proven loops work. What's banned is the saturated formula games: "Throw a ___", "Grow a ___", "Steal a ___" with a new theme. There are thousands of those. Reference games are only for learning what went well and what went wrong, never for copying 1:1. **Swap test:** if the only change is the theme or name, it's a reskin.
 
 ## 9. Feel like the hits, with lots of creatures
 New ideas should feel like the proven hits (Steal An Egg, Grow a Garden: collect → earn → upgrade, rare spawns, social tension) but with a new core action. Pets/creatures are good **when there are lots of different ones**. Never build a game around a single animal.
