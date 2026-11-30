@@ -21,6 +21,7 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 7. Never overcomplicate the core loop. Daily rewards ≠ retention. Monetisation ≠ fun.
 8. Label every claim: **[Evidence]** (sourced), **[Assumption]**, **[Prediction]**.
 9. Challenge your own top pick: always write "why it could fail".
+10. **Check whether competitors spiked and died.** Pull live stats (`games.roblox.com/v1/games?universeIds=`) and compare visits/favourites against playing-now. Many mechanic games get millions of visits and 85–95% likes, then fall to near zero (30 Nov 2026: Catch A Zoo 9.3M visits → 0 playing; Robong Survivors 7M → 4; roll the world 9.9M → 362). If so, demand is proven and the gap is **retention**, so design the return-tomorrow layer first.
 
 ## The user's design rules (hard filters)
 

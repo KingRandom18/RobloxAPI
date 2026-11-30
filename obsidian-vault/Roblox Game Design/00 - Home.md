@@ -17,7 +17,8 @@ Research session run on **30 Nov 2026** using the Roblox Game Opportunity Engine
 6. [[06 - Best Opportunity and Prototype Plan]]: the recommendation and what to build first
 7. [[07 - Sources]]: links, dates, limitations
 8. [[08 - Idea - Roll It Home]]: **current pick** (fresh competitor check, 30 Nov)
-9. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
+9. [[09 - More Ideas (30 Nov)]]: Drill & Defend, Paper Rush!, Tiny Nations, Horde Hero
+10. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
 
 ## TL;DR
 - **Best overall pick:** *Roll It Up!* is a co-op/PvP "roll a ball, absorb everything, get huge" game. Demand for this kind of growth game is proven, nobody big owns it on Roblox, a 10-second clip makes instant sense, and you can prototype it in about a week.
