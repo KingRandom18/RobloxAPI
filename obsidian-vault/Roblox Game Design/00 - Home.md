@@ -23,7 +23,7 @@ Research session run on **30 Nov 2026** using the Roblox Game Opportunity Engine
 12. [[12 - Idea - Doomsday Nations (Harsh)]]: ARMAGEDDON but better, 13+ (72)
 13. [[13 - Case Study Library]]: ~50 games, good/bad, why they rose or fell (live stats 30 Nov)
 14. [[14 - Success and Failure Patterns]]: S1–S12 / F1–F15 checklist + audit of our ideas
-15. [[15 - Idea - Stampede Pups]]: herd animals as a puppy in team rounds. New core action, passes the originality test (79)
+15. [[15 - Idea - Stampede Pups]]: ❌ rejected (repetitive, babyish, single animal)
 16. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
 
 ## TL;DR

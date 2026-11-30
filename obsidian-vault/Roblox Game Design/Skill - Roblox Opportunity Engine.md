@@ -48,9 +48,21 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 | 2 | **Anticipation hook** | Is there a repeating "the rare one might come next" moment (e.g. Steal An Egg secret-egg resets, Grow a Garden weather)? It keeps players in longer than they planned. |
 | 3 | **Freedom** | Can the player move and physically interact with the world? A stationary game is only OK if it gives real control (e.g. country-control strategy). A screen/menu you just click (the "Start an AI company" failure) is a reject. |
 | 4 | **Replayable / return tomorrow** | Rounds, offline earnings, collections, prestige, rare spawns. Success = players coming back tomorrow, not session length. Roblox's discovery (since June 2026) weighs 28-day behaviour, so retention matters more than ever. |
-| 5 | **7-year-old simplicity** | Understandable from playing, not reading. No supply chains, ordering computers, crafting trees, multiple confusing currencies. (The user's own supply-ordering game lost most players exactly at that step.) But must not feel brain-dead: give choices and mastery. |
+| 5 | **Easy to pick up, appeals to ALL ages** | Anyone, from a young kid to a teen or adult, understands it within seconds of playing, with no reading. No supply chains, ordering computers, crafting trees or confusing currencies. (The user's own supply-ordering game lost most players exactly at that step.) **But the theme and fun must appeal to everyone, not just little kids**: nothing babyish, and real choices and mastery. |
 | 6 | **Fair monetisation** | "If I were a player, what would I *want* to buy to go faster / get something rare / look cool?" No pay-to-win, no frustration-by-design. Paid random items must show odds and respect PolicyService restrictions (under-18 blocks in some regions). |
 | 7 | **Solo-dev feasible** | A playable prototype in ≤2 weeks. |
+
+## The user's taste (learned from their feedback, apply every run)
+- **Feel like the proven hits.** The user likes the *style* of Steal An Egg / Grow a Garden / Steal a Brainrot: collect → earn → upgrade, rare spawns, social tension. New ideas should have that proven feel with a **new core verb**. "Not like the other games" (odd formats with no proven precedent) is a minus.
+- **Pets/creatures are good when there's variety** (lots of different creatures and rarities). **Avoid games built around a single animal** (e.g. "you're a puppy").
+- **Liked:** Roll It Home ("good, simple loop like Steal An Egg") · harsh strategy (wanted Doomsday Nations harsh, not softened).
+- **Rejected, with reasons (don't repeat these mistakes):**
+  - Paper Rush: ditched
+  - Drill & Defend: two genres glued together; no reason to defend when you can stay underground
+  - Stampede Pups (herding): **repetitive, no appeal, babyish, single animal, nothing like the proven hits**
+  - Soft Tiny Nations: the user wanted it harsh
+  - UFO abduction: a reskin of the ball idea
+- Before pitching, ask: *would a teenager play this? Would it sit next to Steal An Egg on the charts? Is it still fun on the 20th round?*
 
 ## Workflow
 
@@ -81,7 +93,7 @@ Check whether Roblox already has clones of it — Steam hits get cloned on Roblo
 
 ### Step 4 — Generate ideas (only after Steps 1–3)
 Use all methods: A underserved markets · B mechanic transfer · C genre combination · D real-world activity ·
-E better-executed competitor · F emerging trend. Produce ~10–15 raw ideas, cut to a shortlist of 10.
+E better-executed competitor · F emerging trend. Produce ~10–15 raw ideas, cut to a shortlist of 10. Check every idea against **The user's taste** above before scoring.
 
 ### Step 4b — Reference check & pre-mortem (new, mandatory)
 For every shortlisted idea:

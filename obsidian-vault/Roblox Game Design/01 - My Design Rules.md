@@ -33,8 +33,8 @@ A longer loop isn't wrong. It's a deliberate choice of a smaller, older market.
 ## 4. Replayable
 Rounds, offline earnings and unlocks. **What pushes a Roblox game isn't how long someone plays, it's whether they come back tomorrow.**
 
-## 5. Simplicity
-The main audience is under 13. It has to make complete sense to a 7-year-old, **but** it can't be so watered down that it feels brain-dead.
+## 5. Simplicity, for ALL ages
+Anyone should understand it within seconds of playing, from young kids to teens and adults. **But it must appeal to everyone, not just 7-year-olds.** Nothing babyish, and real choices and mastery.
 > Lesson from my own game: players had to use a computer to order supplies. Most reached that stage, ran out of supplies and left. Never put a supply chain or menu between the player and the fun.
 
 ## 6. Monetisation
@@ -46,3 +46,6 @@ Build a playable prototype in ≤2 weeks and test the core mechanic before build
 
 ## 8. No copies, no reskins
 Reference games are only there to learn what went well and what went wrong. **Never copy a game 1:1 or reskin it** (same loop, new theme). Take the lesson, not the game. Every idea must have its own core action, its own loop and its own identity. See the originality test in [[Skill - Roblox Opportunity Engine]].
+
+## 9. Feel like the hits, with lots of creatures
+New ideas should feel like the proven hits (Steal An Egg, Grow a Garden: collect → earn → upgrade, rare spawns, social tension) but with a new core action. Pets/creatures are good **when there are lots of different ones**. Never build a game around a single animal.

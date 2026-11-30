@@ -4,7 +4,9 @@ snapshot: 2026-11-30
 score: 79
 ---
 
-# Stampede Pups! (79/100)
+# Stampede Pups! (79/100): ❌ REJECTED
+
+> **Rejected by me:** too repetitive, no appeal, aimed too young, a single animal, and nothing like the proven hits. Lessons are now in [[01 - My Design Rules]] (rules 5 and 9).
 
 Back to [[00 - Home]] · Checked against [[13 - Case Study Library]] and [[14 - Success and Failure Patterns]]
 

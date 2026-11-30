@@ -185,6 +185,13 @@ Labels: **[E]** evidence (sourced) · **[C]** community/commentary (Reddit, DevF
 
 ---
 
+## H. Trap / bait creature catching [E, 30 Nov 2026]
+| Game | Visits | Fav | Like | Playing |
+|---|---|---|---|---|
+| Wild Trap (closed) | 367K | 905 | 87% | 0 |
+| Trap it 🧀🐀💰 | 407K | 1.4K | 78% | 0 |
+**Lesson:** the trap-and-wait verb has been tried twice and **never spiked**. That's low demand, not a retention gap (compare section C).
+
 ## G. DevForum lessons (developers diagnosing their own games) [C]
 - Mining sim dev: **D1 ~5%**. Funnel showed **almost half of players never looked at the game**, partly due to a long fake loading screen.
 - Another dev: **lost 30% of players in the first minute**. Cause was UI clutter and onboarding.
