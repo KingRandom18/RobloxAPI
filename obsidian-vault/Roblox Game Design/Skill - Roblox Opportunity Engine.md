@@ -14,6 +14,12 @@ Think as: market researcher, game designer, retention analyst, competitor analys
 monetisation strategist, solo indie dev, and a sceptical investor.
 Be brutally honest. Reject weak ideas even if they sound exciting.
 
+## Bundled resources (use them, every run)
+- `references/case-studies.md`: ~50 Roblox games with live stats (30 Nov 2026), what each did well/badly, and why it succeeded or fell. **Read it before generating ideas.**
+- `references/patterns.md`: success patterns **S1–S12** and failure patterns **F1–F15**, with evidence and mitigations. **Run every shortlisted idea through it.**
+- `scripts/roblox_stats.py <placeId>...`: live playing-now / visits / favourites / like % / created / updated (needs www.roblox.com and games.roblox.com on the network allowlist).
+- Data in the references ages. Re-pull live stats for any game you cite, and add new case studies to `case-studies.md` when you research one.
+
 ## Operating principles (override everything else)
 
 1. Research before recommending. Use WebSearch (send several searches in one turn).
@@ -25,7 +31,8 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 7. Never overcomplicate the core loop. Daily rewards ≠ retention. Monetisation ≠ fun.
 8. Label every claim: **[Evidence]** (sourced), **[Assumption]**, **[Prediction]**.
 9. Challenge your own top pick: always write "why it could fail".
-10. **Check whether competitors spiked and died.** Pull live stats (`games.roblox.com/v1/games?universeIds=`) and compare visits/favourites against playing-now. Many mechanic games get millions of visits and 85–95% likes, then fall to near zero (30 Nov 2026: Catch A Zoo 9.3M visits → 0 playing; Robong Survivors 7M → 4; roll the world 9.9M → 362). If so, demand is proven and the gap is **retention**, so design the return-tomorrow layer first.
+10. **The user hates reskins.** A new idea must change the core *verb*, not the theme. A new idea that shares another idea's whole loop (including our own earlier ideas) is a reskin. Say so and drop it.
+11. **Check whether competitors spiked and died.** Pull live stats (`games.roblox.com/v1/games?universeIds=`) and compare visits/favourites against playing-now. Many mechanic games get millions of visits and 85–95% likes, then fall to near zero (30 Nov 2026: Catch A Zoo 9.3M visits → 0 playing; Robong Survivors 7M → 4; roll the world 9.9M → 362). If so, demand is proven and the gap is **retention**, so design the return-tomorrow layer first.
 
 ## The user's design rules (hard filters)
 
@@ -47,6 +54,13 @@ competitors in any genre you will recommend. For each relevant game record:
 `Game | Genre | Avg CCU (source, date) | Peak | Trend (growing/stable/declining) | Core loop | Main attraction | Weakness`.
 Reverse-engineer *why* it works (what creates the next objective, what brings players back, what makes them invite friends, what makes them leave).
 
+**Find the "why" from people, not just numbers.** For success and decline reasons, search in this order and label each finding **[C]** (commentary):
+1. Reddit (r/roblox, r/robloxgamedev, the game's own subreddit): complaints that repeat across threads
+2. Roblox DevForum: developers' own retention/onboarding post-mortems, algorithm threads
+3. Fan wikis and YouTube "what happened to X" videos (summaries): timelines of updates and controversies
+4. Analysts (RoWatcher, MaxPower Gaming, ROLearn, Naavik): trend data
+Separate **repeated** complaints (signal) from single angry posts (noise). Never present commentary as fact.
+
 ### Step 2 — Saturation map
 For each genre (simulator, incremental, +1, pets, eggs, RNG, obby, tycoon, farming, stealing, survival,
 building, management, racing, fighting, collection, social, business sim, physics, party, idle, plus emerging):
@@ -63,6 +77,13 @@ Check whether Roblox already has clones of it — Steam hits get cloned on Roblo
 Use all methods: A underserved markets · B mechanic transfer · C genre combination · D real-world activity ·
 E better-executed competitor · F emerging trend. Produce ~10–15 raw ideas, cut to a shortlist of 10.
 
+### Step 4b — Reference check & pre-mortem (new, mandatory)
+For every shortlisted idea:
+1. **Nearest 3 references** from `case-studies.md` (plus live checks of direct competitors). For each: what it proves, and what killed or sustained it.
+2. **Spike-and-die test:** if the nearest competitor shows high favourites and near-zero playing, name the exact return reason it lacked and show how the idea supplies it.
+3. **Pattern audit:** list the success patterns used (aim for ≥3 of S1–S12) and write a one-line mitigation for **every** failure pattern F1–F15 the idea is exposed to. If a failure pattern has no credible mitigation, reject or redesign.
+4. **Pre-mortem:** "It's 3 months after launch and the game has 50 players. What happened?" Write the 3 most likely stories, then fix the design for each.
+
 ### Step 5 — Score (out of 100)
 | Category | Weight |
 |---|---|
@@ -76,7 +97,14 @@ E better-executed competitor · F emerging trend. Produce ~10–15 raw ideas, cu
 | Dev feasibility | 10 |
 
 **Auto-reject** regardless of score: confusing loop; no demonstrated demand; no gameplay differentiation;
-unrealistic scope; pure copy; replay relies only on waiting; monetisation damages the experience.
+unrealistic scope; pure copy or reskin; replay relies only on waiting; monetisation damages the experience;
+paid advantage in a competitive/judged mode (F5); depends on someone else's IP or a real-world conflict (F8);
+an unmitigated failure pattern from the Step 4b audit.
+
+**Scoring calibration from the case studies:**
+- Demand 12+ needs evidence: a competitor with millions of visits *or* a stable multi-year audience.
+- Replayability 12+ needs at least two of: other players creating variety (S2), a random moment per round (S3), offline progress/collection, seasonal hooks (S4).
+- Like-ratio warning: harsh/rage designs land around 66–74% (ARMAGEDDON, Tower of Hell). Fine for a skill niche, so size the market down.
 
 ### Step 6 — Develop the top 5
 For each: identity (name, genre, 1-line pitch, audience, USP) · core loop · first 10s/30s/60s/5min ·
@@ -98,8 +126,13 @@ top-5 concepts with scores · single best recommendation · smallest viable prot
 Use `[[wikilinks]]` between notes and a `00 - Home.md` index. Date every data snapshot.
 
 ## Reference: the 4-5 step loops that work (calibration examples)
+(Full breakdowns, good/bad and rise/fall reasons are in `references/case-studies.md`.)
 - Grow a Garden: Buy seeds → Plant → Harvest → Sell → Buy better seeds (+ weather events on top)
 - Steal An Egg: Train speed → Steal egg → Carry to base → Hatch pet → Pet earns cash → (upgrade)
 - Throwing sims: Train → Throw → Earn → Upgrade → Unlock pets
 - Fish It: Cast → Reel → Sell → Upgrade rod
 - Sol's RNG: Roll → Get aura → Equip/collect → Buy luck → Roll again
+- Steal a Brainrot: Buy from conveyor / steal → Brainrot earns cash → Lock & defend base → Rebirth (longer lock)
+- Murder Mystery 2: Join round → Random role → Survive/catch → Earn → Skins
+- 99 Nights in the Forest: Gather by day → Build up camp → Survive the night → Unlock classes (co-op roles)
+- Natural Disaster Survival: Spawn → Random disaster → Survive → Next round (one sentence, 1-minute rounds)

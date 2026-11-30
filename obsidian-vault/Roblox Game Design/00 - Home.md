@@ -21,7 +21,9 @@ Research session run on **30 Nov 2026** using the Roblox Game Opportunity Engine
 10. [[10 - Idea - Tiny Nations (Top-Down)]]: ⭐ favourite. No avatar: tap/drag to claim, NPC citizens, 3 buildings, 10-min rounds
 11. [[11 - Idea - Balloon Bandits]]: lift things home by balloon, pop others' lifts mid-air (81)
 12. [[12 - Idea - Doomsday Nations (Harsh)]]: ARMAGEDDON but better, 13+ (72)
-13. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
+13. [[13 - Case Study Library]]: ~50 games, good/bad, why they rose or fell (live stats 30 Nov)
+14. [[14 - Success and Failure Patterns]]: S1–S12 / F1–F15 checklist + audit of our ideas
+15. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
 
 ## TL;DR
 - **Top picks:** *Roll It Home!* (80) and *Balloon Bandits!* (81). Both have Steal-An-Egg-simple loops. See [[08 - Idea - Roll It Home]] and [[11 - Idea - Balloon Bandits]].
