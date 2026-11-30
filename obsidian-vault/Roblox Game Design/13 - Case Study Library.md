@@ -208,6 +208,17 @@ Labels: **[E]** evidence (sourced) · **[C]** community/commentary (Reddit, DevF
 | Creatures Tycoon (fuse, 500+ creatures) | 2018 | 34M | 150K | 77% | 0 |
 **Lessons:** creature collecting with a taming/fusion twist has huge demand (471M visits in a year) and *very* high like ratios, but it's packed with new, live competitors. Catch And Tame! shows the spike-and-fade again (471M visits → 524 playing). A new creature game needs a twist none of these have, and a retention layer.
 
+## J. Base raiding (30 Nov 2026) [E]
+| Game | Created | Visits | Like | Playing |
+|---|---|---|---|---|
+| Build to Defend Loot | Jan 2026 | 140M | 86% | 1,089 |
+| Base Raiders | 2018 | 92M | 70% | 0 |
+| Kingdom Clash (offline bases, troop raids) | Oct 2026 | 0.56M | 92% | 343 |
+| Kite Combat (kite fighting) | 2024 | 126M | 81% | 908 |
+| Catch A Meteor! / Steal a Meteor! | 2026 | n/a | n/a | n/a: meteor-catching is taken |
+| Build a Dinosaur, Brush a Fossil, Dig a Fossil, Dig All Dinos | 2025–26 | n/a | n/a | n/a: fossil assembly is crowded |
+**Lesson:** raid/defend has big demand (140M in 11 months), and live raids lead to stomping (Base Raiders 70%).
+
 ## G. DevForum lessons (developers diagnosing their own games) [C]
 - Mining sim dev: **D1 ~5%**. Funnel showed **almost half of players never looked at the game**, partly due to a long fake loading screen.
 - Another dev: **lost 30% of players in the first minute**. Cause was UI clutter and onboarding.
