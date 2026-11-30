@@ -49,3 +49,9 @@ Using a proven core loop with **real tweaks** is fine, because the proven loops 
 
 ## 9. Feel like the hits, with lots of creatures
 New ideas should feel like the proven hits (Steal An Egg, Grow a Garden: collect → earn → upgrade, rare spawns, social tension) but with a new core action. Pets/creatures are good **when there are lots of different ones**. Never build a game around a single animal.
+
+## 10. Title under 5 words that says what you do
+You should understand the game instantly from the name: **verb + thing**.
+- ✅ "Run a Hot Chocolate Stand" · "Grow a Garden" · "Steal an Egg"
+- ❌ "Puppy Stampede and Roundup" (long, complicated) · "Balloon Bandits" (short, but doesn't say what you do)
+**Test:** would someone who's never seen the game guess the core action from the title alone?
