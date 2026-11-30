@@ -64,3 +64,22 @@ You should understand the game instantly from the name: **verb + thing**.
 
 **Use it only when** the single word *is* the fantasy **and** a subtitle of 5 words max or an emoji explains the action. For casual/sim games, stick to verb + thing.
 - Example for our strategy idea: **DOOMSDAY ☢️ Nuke Your Neighbours**
+
+## 11. Pitch in 10 words or fewer
+**Sweet spot: 5–10 words.** 11–14 → simplify. 15+ → too complicated. Every hit fits in 10:
+| Game | One-line pitch | Words |
+|---|---|---|
+| Natural Disaster Survival | Survive random disasters | 3 |
+| Sol's RNG | Roll for rare auras | 4 |
+| Grow a Garden | Plant seeds, harvest, sell, buy better seeds | 7 |
+| ARMAGEDDON | Grow your nation, build nukes, destroy rivals | 7 |
+| Murder Mystery 2 | One murderer, one sheriff, everyone else survives | 7 |
+| 99 Nights in the Forest | Survive 99 nights in a forest with friends | 8 |
+| Steal An Egg | Steal eggs, hatch pets, pets earn cash, get faster | 9 |
+| Steal a Brainrot | Buy or steal brainrots, they earn cash, defend your base | 10 |
+
+## 12. The activity itself must be fun
+Would most people *want* to do it even with no rewards?
+- ✅ War and nukes (ARMAGEDDON), a garden that grows in seconds (Grow a Garden), stealing, getting rare stuff, beating other players, scary survival
+- ❌ Flying a kite, herding, delivering papers: not everyone wants to do those
+- A normal activity only works if it's **exaggerated into a fantasy**
