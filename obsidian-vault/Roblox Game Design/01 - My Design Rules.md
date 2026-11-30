@@ -12,6 +12,15 @@ Back to [[00 - Home]]
 
 ## 2. Very simple core loop: the 4–5 step rule
 The loop must be 4–5 steps. More than that is too complicated for today's young players.
+
+**Loop length decides the audience:**
+| Loop steps | Who it's for | Audience size |
+|---|---|---|
+| 4–5 | Under 13 (Roblox's core) | Largest |
+| 6–7 | Fine-ish, but skews 16+ | Much smaller. ARMAGEDDON's ~1K CCU is an example ([[02a - ARMAGEDDON Teardown]]) |
+| 8+ | Niche hardcore | Tiny |
+
+A longer loop isn't wrong. It's a deliberate choice of a smaller, older market.
 - **Grow a Garden:** Buy seeds → Plant → Collect → Sell → Buy better seeds
 - **Throwing sims:** Train → Throw → Make money → Upgrade
 - **Events sit on top of the loop**, never inside it. Grow a Garden's weather and Steal An Egg's egg resets don't change the loop. They're *incentives*: "a rare one might spawn next, I'll just wait." That keeps players in far longer than they intended.

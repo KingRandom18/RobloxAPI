@@ -34,7 +34,7 @@ Found a nation, grow it across a living world map, and climb the arms race: tact
 - **Viral ✅:** nukes, betrayal and the whole map going dark make great clips.
 
 ## Where it's weak
-- **Simplicity ❌ for under-13s:** warhead tiers, MIRVs, ABM, radar, alliances and truces add up to far more than 4–5 concepts. The loop is closer to 7 steps.
+- **Simplicity ❌ for under-13s:** warhead tiers, MIRVs, ABM, radar, alliances and truces add up to far more than 4–5 concepts. The loop is closer to 6–7 steps. That's playable, but it pushes the game into the **16+ range, where Roblox has far fewer players**. This is likely the main reason it sits at ~1K CCU (see the loop-length table in [[01 - My Design Rules]]).
 - **66% like ratio:** a third of voters disliked it. [Assumption] Likely causes: getting nuked by bigger/older players, and losing everything at midnight even if you played well.
 - **Small audience:** ~1K CCU after almost a year. It's a real, stable niche, not a mass market. That fits [[03 - Genre Saturation]] (strategy = low demand / low competition).
 

@@ -30,7 +30,7 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 
 | # | Rule | Test |
 |---|------|------|
-| 1 | **4–5 step core loop** | Can it be written as `A → B → C → D (→ E)` where the last step feeds the first? More than 5 = too complex. Events/weather sit *on top of* the loop, never inside it. |
+| 1 | **4–5 step core loop** | Can it be written as `A → B → C → D (→ E)` where the last step feeds the first? Events/weather sit *on top of* the loop, never inside it. **Loop length sets the audience:** 4–5 steps = under-13 core (largest); 6–7 = fine-ish but skews 16+ (much smaller, e.g. ARMAGEDDON at ~1K CCU); 8+ = niche. If a concept needs 6–7 steps, say so explicitly and size its market down accordingly. |
 | 2 | **Anticipation hook** | Is there a repeating "the rare one might come next" moment (e.g. Steal An Egg secret-egg resets, Grow a Garden weather)? It keeps players in longer than they planned. |
 | 3 | **Freedom** | Can the player move and physically interact with the world? A stationary game is only OK if it gives real control (e.g. country-control strategy). A screen/menu you just click (the "Start an AI company" failure) is a reject. |
 | 4 | **Replayable / return tomorrow** | Rounds, offline earnings, collections, prestige, rare spawns. Success = players coming back tomorrow, not session length. Roblox's discovery (since June 2026) weighs 28-day behaviour, so retention matters more than ever. |
