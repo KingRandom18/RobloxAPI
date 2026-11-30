@@ -10,6 +10,7 @@ Research session run on **30 Nov 2026** using the Roblox Game Opportunity Engine
 ## Notes
 1. [[01 - My Design Rules]]: the 7 rules every idea must pass
 2. [[02 - Market Research Nov 2026]]: what's popular and why (reverse engineered)
+   - [[02a - ARMAGEDDON Teardown]]: the no-movement game that still works
 3. [[03 - Genre Saturation]]: which markets are crowded and which have gaps
 4. [[04 - Steam Mechanic Transfer]]: indie mechanics that could work on Roblox
 5. [[05 - Shortlist and Top 5 Concepts]]: 10 opportunities, 5 fully developed and scored

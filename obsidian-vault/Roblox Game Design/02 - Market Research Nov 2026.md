@@ -32,7 +32,8 @@ Back to [[00 - Home]] · Sources: [[07 - Sources]]
 | Sol's RNG | RNG / collection | ~50–70K (2026 reports) | Slowly declining, but 2+ years alive | Roll → get aura → equip/collect → buy luck → roll | "Next roll could be legendary" | Outlier. Most RNG games spike and die |
 | Clean The Library | Cleaning (real-world chore) | Peak 84K (June 2026) | Spawned a whole cleaning wave | Clean → earn → upgrade tool → bigger area | Satisfying, calm, all ages | Instantly copied (supermarket, toy store, museum...) |
 | Throwing Simulator / Launch a Wheel | Throw sim | ~5K / ~10.6K | Long tail | Train → throw → earn → upgrade → pets | Big numbers | Small, crowded |
-| RoFront [World PvP] | Map-based grand strategy | Unknown | Niche | Hold land → build army → attack → nukes | Controlling a country | Older/niche, hard networking. (I couldn't find a game called "ARMAGEDDON". RoFront is the closest match.) |
+| **ARMAGEDDON ☢️ Nuclear World War** | Real-time territory strategy | **979 playing** (Roblox API, 30 Nov 2026) | Small but alive; updated 21 Nov 2026 | Found nation → grow territory → research weapons/defences → strike rivals → (Doomsday Clock ends the match) | Controlling a whole country, nukes, alliances and betrayals, 100-player servers | 66% like ratio (3,612 up / 1,842 down). Lots of systems for young kids. See [[02a - ARMAGEDDON Teardown]] |
+| RoFront [World PvP] | Map-based grand strategy | Unknown | Niche | Hold land → build army → attack → nukes | Controlling a country | Older/niche, hard networking |
 
 ## Reverse engineering: what the winners share
 1. **Instant physical verb.** Steal, throw, plant, cast, roll. You do the core action within 10 seconds.

@@ -19,7 +19,7 @@ The loop must be 4–5 steps. More than that is too complicated for today's youn
 ## 3. Give the player freedom
 99% of Roblox lets you move around. When a game breaks that, players get uncomfortable and leave.
 - ❌ *Start an AI Company*: you just use a monitor and open gifts. No movement, so it failed.
-- ✅ *Nuclear-war country-control strategy* (like RoFront): you can't walk, but you control a whole country and its troops. That's a different genre, and the **control** replaces the movement.
+- ✅ *ARMAGEDDON ☢️ Nuclear World War*: you can't walk, but you control a whole country and its troops. That's a different genre, and the **control** replaces the movement. See [[02a - ARMAGEDDON Teardown]].
 
 ## 4. Replayable
 Rounds, offline earnings and unlocks. **What pushes a Roblox game isn't how long someone plays, it's whether they come back tomorrow.**
