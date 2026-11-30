@@ -1,5 +1,7 @@
 # Success & Failure Patterns
 
+> ⚠️ **Reference only. Do not copy.** These games are here to learn what went well and what went wrong. Never clone one 1:1 or reskin it with a new theme. Take the *lesson*, not the game. See the originality test in `SKILL.md`, principle 10.
+
 Distilled from `case-studies.md` (snapshot 30 Nov 2026). Every pattern names its evidence.
 Use this as a **checklist on every idea**: count the success patterns it uses, and give a written mitigation for every failure pattern it's exposed to.
 

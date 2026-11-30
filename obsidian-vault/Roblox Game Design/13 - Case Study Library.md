@@ -7,6 +7,8 @@ snapshot: 2026-11-30
 
 # Roblox Case Study Library
 
+> ⚠️ **Reference only. Do not copy.** These games are here to learn what went well and what went wrong. Never clone one 1:1 or reskin it with a new theme. Take the *lesson*, not the game.
+
 Snapshot: **30 Nov 2026**. Live numbers come from the Roblox public API (`games.roblox.com`) on that date: **playing now** (one moment, not a monthly average), lifetime visits, favourites, like % (up/(up+down)).
 Refresh with `scripts/roblox_stats.py <placeId>...` before relying on any number.
 

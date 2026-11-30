@@ -31,7 +31,13 @@ Be brutally honest. Reject weak ideas even if they sound exciting.
 7. Never overcomplicate the core loop. Daily rewards ≠ retention. Monetisation ≠ fun.
 8. Label every claim: **[Evidence]** (sourced), **[Assumption]**, **[Prediction]**.
 9. Challenge your own top pick: always write "why it could fail".
-10. **The user hates reskins.** A new idea must change the core *verb*, not the theme. A new idea that shares another idea's whole loop (including our own earlier ideas) is a reskin. Say so and drop it.
+10. **References are for learning, never for copying.** Every game in `references/` (and any competitor you research) is there only to learn what went well and what went wrong. **Never copy a game 1:1, and never reskin one**: no cloning its loop, map, characters, art, UI, name or monetisation setup with a new theme. Take *lessons* ("theft needs counterplay", "protect the economy"), not *games*.
+    **Originality test (every idea must pass all four):**
+    1. **New core verb:** the main thing the player physically does is not the same as the reference's (stealing on foot ≠ popping balloons mid-air).
+    2. **Different loop:** if you swapped the theme back to the reference's, would it be the same game? If yes → reskin → drop it.
+    3. **Not a self-reskin:** it doesn't share the whole loop of one of our own earlier ideas.
+    4. **Own identity:** original name, characters, art direction and world (no borrowed IP, no look-alike branding).
+    When describing an idea, say which **lesson** you took from each reference, never "like X but with Y"
 11. **Check whether competitors spiked and died.** Pull live stats (`games.roblox.com/v1/games?universeIds=`) and compare visits/favourites against playing-now. Many mechanic games get millions of visits and 85–95% likes, then fall to near zero (30 Nov 2026: Catch A Zoo 9.3M visits → 0 playing; Robong Survivors 7M → 4; roll the world 9.9M → 362). If so, demand is proven and the gap is **retention**, so design the return-tomorrow layer first.
 
 ## The user's design rules (hard filters)
@@ -97,7 +103,7 @@ For every shortlisted idea:
 | Dev feasibility | 10 |
 
 **Auto-reject** regardless of score: confusing loop; no demonstrated demand; no gameplay differentiation;
-unrealistic scope; pure copy or reskin; replay relies only on waiting; monetisation damages the experience;
+unrealistic scope; pure copy, 1:1 clone or reskin of any reference (fails the originality test); replay relies only on waiting; monetisation damages the experience;
 paid advantage in a competitive/judged mode (F5); depends on someone else's IP or a real-world conflict (F8);
 an unmitigated failure pattern from the Step 4b audit.
 

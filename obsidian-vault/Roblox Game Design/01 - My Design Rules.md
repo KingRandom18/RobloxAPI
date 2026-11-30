@@ -43,3 +43,6 @@ It should be good, but the game has to be fun enough that it doesn't look like a
 
 ## 7. Feasible solo
 Build a playable prototype in ≤2 weeks and test the core mechanic before building a big game.
+
+## 8. No copies, no reskins
+Reference games are only there to learn what went well and what went wrong. **Never copy a game 1:1 or reskin it** (same loop, new theme). Take the lesson, not the game. Every idea must have its own core action, its own loop and its own identity. See the originality test in [[Skill - Roblox Opportunity Engine]].
