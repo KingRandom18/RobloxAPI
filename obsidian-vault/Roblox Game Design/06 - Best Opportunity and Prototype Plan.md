@@ -6,6 +6,8 @@ tags: [roblox, recommendation, prototype]
 
 Back to [[00 - Home]] · Full concept: [[05 - Shortlist and Top 5 Concepts]]
 
+> **Update 30 Nov 2026:** a fresh competitor check found *roll the world 🌎* (launched 6 Oct, ~10M visits, now 362 playing) and two Roblox moving games that also faded. The pick has been revised to [[08 - Idea - Roll It Home]], which adds the missing retention layer.
+
 ## Recommendation: Roll It Up!
 
 **Why this one:**
