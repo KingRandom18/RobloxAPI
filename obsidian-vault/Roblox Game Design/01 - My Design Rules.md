@@ -55,3 +55,12 @@ You should understand the game instantly from the name: **verb + thing**.
 - ✅ "Run a Hot Chocolate Stand" · "Grow a Garden" · "Steal an Egg"
 - ❌ "Puppy Stampede and Roundup" (long, complicated) · "Balloon Bandits" (short, but doesn't say what you do)
 **Test:** would someone who's never seen the game guess the core action from the title alone?
+
+**Exception: brand word + explainer** (why ARMAGEDDON ☢️ Nuclear World War works):
+1. **The one word is the whole fantasy.** "Armageddon" = the end of the world, so you instantly know it's about destroying everything.
+2. **The emoji and subtitle explain the rest.** ☢️ = nukes, and "Nuclear World War" (3 words) says exactly what you do.
+3. **It suits older genres.** Strategy, shooters, horror and competitive games often use a punchy one-word brand because it feels serious and memorable: DOORS, RIVALS, Jailbreak, Arsenal, Piggy.
+4. **It's easy to say and search**, which matters for YouTube/TikTok titles and word of mouth.
+
+**Use it only when** the single word *is* the fantasy **and** a subtitle of 5 words max or an emoji explains the action. For casual/sim games, stick to verb + thing.
+- Example for our strategy idea: **DOOMSDAY ☢️ Nuke Your Neighbours**
