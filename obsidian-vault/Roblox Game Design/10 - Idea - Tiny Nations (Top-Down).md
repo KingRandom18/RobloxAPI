@@ -10,34 +10,36 @@ status: favourite
 Back to [[00 - Home]] · Earlier version: [[09 - More Ideas (30 Nov)#3. Tiny Nations (72/100)|Tiny Nations v1]] · Inspiration: [[02a - ARMAGEDDON Teardown]]
 
 ## Pitch
-You're a little king walking around a top-down map. **Walk on land to make it yours**, build towers to protect it, and grow the biggest kingdom before the 10-minute round ends.
+A top-down map of tiles. **Tap or drag along your border and your little citizens run out and plant flags.** Build towers to protect your land, and grow the biggest kingdom before the 10-minute round ends.
 
-**Audience:** 7–13 · **USP:** ARMAGEDDON's "I control a country" feeling with only 4 concepts to learn, and with **movement** (you walk your kingdom, you don't click menus).
+**You never see your own avatar.** It's parts, UI and NPCs, like ARMAGEDDON. It passes the freedom rule through **control** (live opponents, a changing map, acting directly on the map), not movement.
+
+**Audience:** 7–13 · **USP:** ARMAGEDDON's "I control a country" feeling with only 4 concepts to learn, and a map full of little NPCs so it feels alive, not like a spreadsheet.
 
 ## What changed from v1 (simplified)
 | v1 | v2 (top-down) |
 |---|---|
-| Click tiles to attack, troops | **No troops.** Your king walks onto tiles to claim them |
+| Troops you command | **No troops to manage.** Tap/drag tiles and NPC citizens claim them automatically |
 | 3+ building types plus attacks | **3 buildings total**, each with one job |
 | 12-min rounds | **10-min rounds** with a big finale |
-| Stationary strategy | Top-down camera, but you physically move. That passes the freedom rule |
+| Avatar on a map | **No avatar.** Parts + UI + NPCs only (pan/pinch-zoom camera) |
 
-Removing troops is the big win. No unit pathfinding or army micro-management, and far easier networking for a solo dev.
+No troops and no avatar means no army micro-management, no character networking, and much less to build for a solo dev.
 
 ## Core loop (4 steps)
-**Walk on land to claim it → Your land makes coins → Build (Tower / Cannon / Gold Mine) → Push into enemy land → claim more**
+**Tap/drag to claim land → Your land makes coins → Build (Tower / Cannon / Gold Mine) → Push into enemy land → claim more**
 
 ## The whole game in 5 rules (what a 7-year-old needs to know)
-1. **Stand on a tile next to your land, and it turns your colour.** Empty land takes 1 s, enemy land takes 3 s.
+1. **Tap (or drag along) tiles next to your land.** A citizen runs out and plants your flag. Empty land takes 1 s, enemy land takes 3 s.
 2. **Every tile you own gives coins.**
-3. **Tower 🛡️:** enemies can't claim tiles near it, and they get bounced back to their castle if they walk in.
+3. **Tower 🛡️:** enemies can't claim tiles near it. Their citizens get scared off and run home.
 4. **Cannon 💣:** automatically shoots the nearest enemy tower until it breaks.
 5. **Gold Mine 💰:** doubles coins from the tiles around it.
 
-That's it. No other currencies, menus or resources. Building = stand on your tile, tap one of 3 big buttons.
+That's it. No other currencies, menus or resources. Building = tap your tile, then tap one of 3 big icons that pop up **on the map**. A builder NPC walks over and builds it.
 
 ## Anticipation hook (on top of the loop)
-- Every 2 minutes a **supply crate** parachutes into no-man's land: Mega Tower, Speed Boots, a Golden Cannon. Everyone races to walk there first.
+- Every 2 minutes a **supply crate** parachutes into no-man's land: Mega Tower, Fast Flags (double claim speed), a Golden Cannon. Whoever claims the crate's tile first gets it, so everyone expands toward it.
 - **Golden Hour (last 60 s):** every tile is worth 2× and crates rain down. Big swings, big comebacks, a dramatic finish.
 
 ## Fairness for little kids
@@ -46,13 +48,13 @@ That's it. No other currencies, menus or resources. Building = stand on your til
 - Biggest kingdom wins the crown. Everyone earns XP based on their best size, so losing still progresses you.
 
 ## First minute
-- **0–10 s:** you spawn on your castle tile with a glowing ring of empty land around you. You walk and tiles flip to your colour with a satisfying *pop*.
-- **10–30 s:** the coin counter ticks up. The Tower button lights up: "Protect your land!"
-- **30–60 s:** you place a tower. A neighbour's colour creeps toward you and bounces off your tower's zone. You get it.
-- **5 min:** first crate drop. You race a bot for it, grab a Golden Cannon, and smash into a rival's land.
+- **0–10 s:** the camera shows your castle with a glowing ring of empty tiles around it and a pulsing finger icon. You tap one, a little citizen runs out, and the flag goes up with a *pop*.
+- **10–30 s:** you drag along the border and a whole row of citizens runs out. The coin counter ticks up. A tower icon pulses: "Protect your land!"
+- **30–60 s:** you place a tower and a builder NPC builds it. A neighbour's colour creeps toward you and their citizens run away from your tower. You get it.
+- **5 min:** first crate drop. You race a bot's border toward it, win a Golden Cannon, and smash into a rival's land.
 
 ## Return-tomorrow test
-- **5 min:** claiming feels good immediately (painting satisfaction).
+- **5 min:** claiming feels good immediately (drag-to-paint satisfaction, citizens rushing out).
 - **30 min:** different rivals every round, try new strategies, chase the crown.
 - **Tomorrow:** a **daily map** (Islands, Snowy Mountains, Volcano where lava eats tiles) and a daily crown challenge.
 - **Next week:** Nation Level unlocks cosmetic flags, king outfits, tile patterns, castle styles. The weekly crown leaderboard.
@@ -71,8 +73,8 @@ That's it. No other currencies, menus or resources. Building = stand on your til
 | Item | Who buys / why | Free still fun? |
 |---|---|---|
 | Flags, tile patterns, castle styles | Kids who want their kingdom to look cool on the map | Yes |
-| King outfits and trails | Show-offs | Yes |
-| Claim effects (fireworks when tiles flip) | Satisfaction seekers | Yes |
+| Citizen skins (knights, robots, penguins) | Show-offs: your army of little NPCs looks unique | Yes |
+| Claim effects (fireworks when flags go up) | Satisfaction seekers | Yes |
 | Private servers with custom rules | Friend groups | Yes |
 | Season pass (cosmetic track) | Regular players | Yes |
 
@@ -80,8 +82,8 @@ Nothing that makes you stronger in a round.
 
 ## Development
 **Difficulty: Moderate** (was Difficult with troops).
-- **Systems:** tile grid (e.g. 40×40 parts with server-authoritative ownership), claim-on-stand timer, coin tick, 3 buildings, crate spawner, round manager, simple bots (walk to the nearest claimable tile, place a tower when rich), DataStore (XP, cosmetics).
-- **Assets:** tiles, 3 buildings, castle, crate, king avatar. All low-poly.
+- **Systems:** fixed top-down camera with pan/pinch-zoom, tile grid (e.g. 40×40 parts with server-authoritative ownership), tap/drag claim queue, coin tick, 3 buildings, crate spawner, round manager, cosmetic NPC citizens (client-side only, simple walk-to-tile animation, so no server cost), simple bots, DataStore (XP, cosmetics).
+- **Assets:** tiles, 3 buildings, castle, crate, 1 citizen NPC model. All low-poly.
 - **Time [Assumption: solo dev comfortable with Luau]:** prototype ~1 week · MVP 3–4 weeks · release 6–8 weeks.
 - **Biggest risk:** balancing (do towers make defence too strong?), and bots must feel alive.
 
@@ -94,12 +96,13 @@ Nothing that makes you stronger in a round.
 - Territory games may stay a **smaller, older niche** no matter how simple (CTW WW2's ~3.9K is the ceiling seen so far).
 - It turns into "Territory.io with buildings" if rounds feel the same. Daily maps and crates must create variety.
 - Bots that feel dumb make empty servers feel dead.
+- **No avatar is a known trade-off:** most of Roblox's audience expects their character. ARMAGEDDON's ~1K CCU partly reflects that. The NPC citizens are there to make the map feel alive and compensate.
 
 ## Smallest prototype (~1 week)
-1. One 30×30 grid map, 4 players + 3 bots
-2. Walk-to-claim (neutral 1 s, enemy 3 s), adjacency rule
+1. One 30×30 grid map, top-down camera, 4 players + 3 bots
+2. Tap/drag-to-claim (neutral 1 s, enemy 3 s), adjacency rule. Citizens can be simple coloured blocks for now
 3. Coins per tile
 4. **Tower only** (no cannon or mine yet)
 5. 10-minute round, biggest wins
 
-**Watch for:** do kids understand claiming within 10 seconds without being told? Do they place a tower on their own? Do they immediately want **another round**? If they don't ask for another round, the core isn't fun yet.
+**Watch for:** do kids understand tapping/dragging to claim within 10 seconds without being told? Do they place a tower on their own? Do they immediately want **another round**? If they don't ask for another round, the core isn't fun yet.
