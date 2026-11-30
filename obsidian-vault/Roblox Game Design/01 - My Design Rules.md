@@ -1,0 +1,36 @@
+---
+tags: [roblox, game-design, rules]
+---
+
+# My Design Rules
+
+Back to [[00 - Home]]
+
+## 1. Avoid saturated clone markets
+"+1", "throw for pets", "steal a ___" and egg hatchers are the most popular formats, and that's exactly the problem. You aren't competing with 2–5 games. You're competing with **thousands**, and the leaders have teams, budgets and YouTuber deals.
+> Evidence: new "steal a" clones launch daily, and the Steal a Brainrot devs have filed at least 4 lawsuits against imitators. Kotaku: Steal-a-X clones are crowding the charts.
+
+## 2. Very simple core loop: the 4–5 step rule
+The loop must be 4–5 steps. More than that is too complicated for today's young players.
+- **Grow a Garden:** Buy seeds → Plant → Collect → Sell → Buy better seeds
+- **Throwing sims:** Train → Throw → Make money → Upgrade
+- **Events sit on top of the loop**, never inside it. Grow a Garden's weather and Steal An Egg's egg resets don't change the loop. They're *incentives*: "a rare one might spawn next, I'll just wait." That keeps players in far longer than they intended.
+
+## 3. Give the player freedom
+99% of Roblox lets you move around. When a game breaks that, players get uncomfortable and leave.
+- ❌ *Start an AI Company*: you just use a monitor and open gifts. No movement, so it failed.
+- ✅ *Nuclear-war country-control strategy* (like RoFront): you can't walk, but you control a whole country and its troops. That's a different genre, and the **control** replaces the movement.
+
+## 4. Replayable
+Rounds, offline earnings and unlocks. **What pushes a Roblox game isn't how long someone plays, it's whether they come back tomorrow.**
+
+## 5. Simplicity
+The main audience is under 13. It has to make complete sense to a 7-year-old, **but** it can't be so watered down that it feels brain-dead.
+> Lesson from my own game: players had to use a computer to order supplies. Most reached that stage, ran out of supplies and left. Never put a supply chain or menu between the player and the fun.
+
+## 6. Monetisation
+It should be good, but the game has to be fun enough that it doesn't look like a cash grab. Ask: *"If I were a player, what would I want or need to progress faster, get a rare item, or look cool?"*
+- Paid random items (paid eggs, spins) must list every outcome with real odds, and you must use PolicyService to block them for restricted users (e.g. under-18s in the UK and Brazil). Prefer transparent purchases.
+
+## 7. Feasible solo
+Build a playable prototype in ≤2 weeks and test the core mechanic before building a big game.
