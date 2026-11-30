@@ -21,7 +21,8 @@ Research session run on **30 Nov 2026** using the Roblox Game Opportunity Engine
 10. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
 
 ## TL;DR
-- **Best overall pick:** *Roll It Up!* is a co-op/PvP "roll a ball, absorb everything, get huge" game. Demand for this kind of growth game is proven, nobody big owns it on Roblox, a 10-second clip makes instant sense, and you can prototype it in about a week.
-- **Runner-up:** *Moving Day*, a co-op physics game where you carry furniture into a truck. It's made for friends and funny clips.
+- **Current pick:** *Roll It Home!* (80). Roll a ball, absorb everything, bring rares home to a display that earns offline. See [[08 - Idea - Roll It Home]].
+- **Other ideas:** Drill & Defend (76), Paper Rush! (74, easiest to build), Tiny Nations (72), Horde Hero (66). See [[09 - More Ideas (30 Nov)]].
+- **Key lesson:** most fresh-mechanic Roblox games get millions of visits and then drop to near zero. **Retention is the gap**, not ideas.
 - **Avoid:** Steal-a-X, +1, egg/pet hatchers, cleaning games, hide-as-a-prop. Demand is real, but you'd be fighting hundreds of clones and polished first movers.
 - **Big platform shift:** Roblox daily players fell from 152M to 123M, and in June 2026 discovery started judging games on **28 days of player behaviour instead of 7**. That rewards your "do they come back tomorrow?" rule more than ever.
