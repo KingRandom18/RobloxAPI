@@ -30,7 +30,9 @@ Most mechanic-based games **get millions of visits and great like ratios, then d
 
 ---
 
-## 1. Drill & Defend (76/100)
+## 1. Drill & Defend (76/100): ⏸ SHELVED
+
+> **Shelved after review:** it's two genres glued together. In a persistent game, the smart play is to stay underground, and if your defence just gets destroyed, defending feels pointless. Dome Keeper only works because losing the dome ends the whole run.
 
 **Pitch:** Drill deep for treasure, but when the siren sounds, monsters attack your surface base. Get back up in time.
 **Audience:** 7–13 · **USP:** greed vs. danger. "One more gem before the wave..."
@@ -55,7 +57,7 @@ Most mechanic-based games **get millions of visits and great like ratios, then d
 
 ---
 
-## 2. Paper Rush! (74/100)
+## 2. Paper Rush! (74/100): ❌ DITCHED
 
 **Pitch:** Ride your bike down the street and throw newspapers into mailboxes. Hit the golden house for huge tips, and dodge the dogs!
 **Audience:** 6–13 · **USP:** a skill-based throwing game where *aim* matters. Throwing sims are just "click harder".
@@ -79,7 +81,7 @@ Most mechanic-based games **get millions of visits and great like ratios, then d
 
 ---
 
-## 3. Tiny Nations (72/100)
+## 3. Tiny Nations (72/100): ⭐ developed further in [[10 - Idea - Tiny Nations (Top-Down)]]
 
 **Pitch:** The "run a country" feeling from [[02a - ARMAGEDDON Teardown|ARMAGEDDON]], made simple enough for a 7-year-old, in 12-minute rounds.
 **Audience:** 9–14 (older than the others) · **USP:** the only kid-sized territory game.

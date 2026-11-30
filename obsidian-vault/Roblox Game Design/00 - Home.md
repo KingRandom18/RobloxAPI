@@ -18,11 +18,13 @@ Research session run on **30 Nov 2026** using the Roblox Game Opportunity Engine
 7. [[07 - Sources]]: links, dates, limitations
 8. [[08 - Idea - Roll It Home]]: **current pick** (fresh competitor check, 30 Nov)
 9. [[09 - More Ideas (30 Nov)]]: Drill & Defend, Paper Rush!, Tiny Nations, Horde Hero
-10. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
+10. [[10 - Idea - Tiny Nations (Top-Down)]]: ⭐ favourite. Walk to claim land, 3 buildings, 10-min rounds
+11. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
 
 ## TL;DR
 - **Current pick:** *Roll It Home!* (80). Roll a ball, absorb everything, bring rares home to a display that earns offline. See [[08 - Idea - Roll It Home]].
-- **Other ideas:** Drill & Defend (76), Paper Rush! (74, easiest to build), Tiny Nations (72), Horde Hero (66). See [[09 - More Ideas (30 Nov)]].
+- **Favourite:** *Tiny Nations* (77), a top-down walk-to-claim kingdom game. See [[10 - Idea - Tiny Nations (Top-Down)]].
+- **Shelved/ditched:** Drill & Defend (genre mash-up, no reason to defend), Paper Rush! See [[09 - More Ideas (30 Nov)]].
 - **Key lesson:** most fresh-mechanic Roblox games get millions of visits and then drop to near zero. **Retention is the gap**, not ideas.
 - **Avoid:** Steal-a-X, +1, egg/pet hatchers, cleaning games, hide-as-a-prop. Demand is real, but you'd be fighting hundreds of clones and polished first movers.
 - **Big platform shift:** Roblox daily players fell from 152M to 123M, and in June 2026 discovery started judging games on **28 days of player behaviour instead of 7**. That rewards your "do they come back tomorrow?" rule more than ever.
